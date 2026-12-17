@@ -1,7 +1,7 @@
 {
-  "name": "pine-mist-theme",
-  "displayName": "松雾 Pine Mist",
-  "description": "A calm, low-contrast pine forest theme, light and dark. 松林色系，对比柔和，适合长时间看，含深浅两套",
+  "name": "songwu-pine-mist",
+  "displayName": "松雾 Pine Mist Theme",
+  "description": "A calm green theme for people who write more than code: Markdown, docs and Claude Code chats. Light and dark. 松雾，给不只写代码的人用的皮肤，含深浅两套",
   "version": "1.0.0",
   "publisher": "Hexhexin",
   "license": "MIT",
@@ -17,7 +17,12 @@
     "forest",
     "light",
     "dark",
-    "markdown"
+    "markdown",
+    "writing",
+    "notes",
+    "claude code",
+    "soft",
+    "绿色"
   ],
   "repository": {
     "type": "git",
