@@ -1,0 +1,48 @@
+{
+  "name": "pine-mist-theme",
+  "displayName": "松雾",
+  "description": "A calm, low-contrast pine forest theme, light and dark. 松林色系，对比柔和，适合长时间看，含深浅两套",
+  "version": "1.0.0",
+  "publisher": "hexhexin",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1c2b26",
+    "theme": "dark"
+  },
+  "keywords": [
+    "theme",
+    "color-theme",
+    "green",
+    "forest",
+    "light",
+    "dark",
+    "markdown"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hexhexin/pine-mist-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Pine Mist",
+        "label": "松雾 Pine Mist Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pine-mist.json"
+      },
+      {
+        "id": "Pine Mist Light",
+        "label": "松雾 Pine Mist Light",
+        "uiTheme": "vs",
+        "path": "./themes/pine-mist-light.json"
+      }
+    ]
+  }
+}
