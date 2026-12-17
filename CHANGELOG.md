@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Easier to find in search. No color changes.
+- 补充搜索词，更容易搜到。颜色没有变化。
+
 ## 1.0.0
 
 - First public release, with light and dark versions.
