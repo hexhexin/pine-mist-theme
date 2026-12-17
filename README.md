@@ -1,36 +1,35 @@
 # 松雾 Pine Mist
 
-A calm, low-glare theme inspired by a misty pine forest, with a light and a dark version. Tuned for long reading and writing sessions, not just for code.
+**A VS Code theme for people who write more than code.**
 
-松林色系、对比柔和的皮肤，含浅色和深色两套。除了写代码，也特别照顾长时间读写文档。
+Notes, specs, docs, long chats with an AI assistant: if that is how you spend your day in VS Code, Pine Mist is made for you. Soft forest greens, clear headings, and nothing that shouts. Light and dark versions included.
 
-![Pine Mist preview](images/preview.png)
+[中文介绍](#中文介绍)
 
-## Features
+![Pine Mist in light and dark, with a Markdown file and a chat panel](images/preview-en.png)
 
-- **Light and dark, one palette.** Switch between them with your system appearance.
-- **Markdown first.** Each heading level has its own color, and bold text and list markers stay easy to spot.
-- **One color, one meaning in code.** Keywords are pine green, functions lake blue, types wheat, strings moss, numbers bark orange.
-- **Readable by design.** Code text keeps a contrast ratio of at least 4.5:1 against the editor background.
-- **The current item stands out.** The active tab, the selected file and the input border share one sprout green.
+## Is it for you?
 
-## 特点
+- **You write in Markdown.** Each of the first five heading levels has its own color, so you can see where you are in a long document at a glance.
+- **You work with Claude Code.** The chat panel was designed along with the editor: clean message boxes, a sprout green outline, and no harsh red around the input.
+- **You spend all day in the editor.** Backgrounds are tinted instead of pure white or pure black, and contrast is gentle without going blurry.
+- **You switch between day and night.** Both versions share one palette, so your files still feel familiar after dark.
 
-- **深浅两套，同一组颜色**，可以跟随系统外观自动切换
-- **为 Markdown 优化**：标题每级一个颜色，加粗和列表符号一眼能看到
-- **代码里一种颜色只管一件事**：关键词松针绿、函数湖水蓝、类型麦穗黄、字符串苔藓绿、数字树皮橙
-- **看得清**：代码文字和编辑区背景的对比度不低于 4.5:1
-- **当前位置很明显**：当前标签、选中的文件和输入框边框，用同一种嫩芽绿
+Prefer neon colors and strong contrast? This one is probably not for you.
 
-![Pine Mist code colors](images/code.png)
+## And when you do write code
 
-## Usage
+Every color has one job: keywords are pine green, functions lake blue, types wheat, strings moss, and numbers bark orange. Code text keeps a contrast ratio of at least 4.5:1 against the editor background.
 
-1. Install the extension.
+![TypeScript, Python, JSON and CSS in Pine Mist](images/code.png)
+
+## Get started
+
+1. Click **Install**.
 2. Press `Cmd+K` then `Cmd+T` (`Ctrl+K` then `Ctrl+T` on Windows and Linux).
-3. Choose **松雾 Pine Mist Light** or **松雾 Pine Mist Dark**.
+3. Pick **松雾 Pine Mist Light** or **松雾 Pine Mist Dark**.
 
-To follow your system appearance, add this to your settings:
+To switch automatically with your system, add this to your settings:
 
 ```json
 {
@@ -40,19 +39,34 @@ To follow your system appearance, add this to your settings:
 }
 ```
 
-## 使用方法
+## 中文介绍
 
-1. 安装插件
-2. 按 `Cmd+K` 再按 `Cmd+T`（Windows 和 Linux 是 `Ctrl`）
-3. 选「松雾 Pine Mist Light」或「松雾 Pine Mist Dark」
+**给不只写代码的人用的 VS Code 皮肤。**
 
-想让它跟随系统自动切换，把上面那段加进 VS Code 设置即可。
+如果你每天在 VS Code 里写笔记、写需求、写文档，或者长时间和 AI 对话，松雾就是为你做的。松林色系，标题清楚，颜色不吵，含浅色和深色两套。
+
+![松雾的浅色和深色](images/preview.png)
+
+**适合这样的你**
+
+- **常写 Markdown**：一到五级标题各有一种颜色，文档再长，也能一眼看出自己在哪一层
+- **常用 Claude Code**：对话面板和编辑区是一起设计的，消息框干净，输入框是嫩芽绿的细边，没有刺眼的红框
+- **一整天都开着编辑器**：背景不是纯白或纯黑，对比柔和，但字不发虚
+- **白天晚上都要用**：深浅两套是同一组颜色，可以跟随系统自动切换
+
+喜欢霓虹色、强对比的话，它可能不适合你。
+
+**怎么用**：安装后按 `Cmd+K` 再按 `Cmd+T`（Windows 和 Linux 把 `Cmd` 换成 `Ctrl`），选「松雾 Pine Mist Light」或「松雾 Pine Mist Dark」。想跟随系统切换，把上面那段设置加进 VS Code。
 
 ## Good to know
 
-In the Claude Code panel, some modes use the theme's error color for the input outline and send button. Pine Mist sets that color to green, so error text in that panel is green too. Errors in the editor and file list stay red.
+- Some Claude Code modes draw the input outline with the theme's error color. Pine Mist makes that color green, so error text in that panel is green too. Errors in the editor and file list stay red.
+- The folder icons in the preview are not part of this theme.
+- Pine Mist is an independent project and is not affiliated with Anthropic.
 
-Claude Code 面板的部分模式会用「错误色」画输入框外圈和发送按钮，松雾把它设成了绿色，所以该面板里的报错文字也是绿色。编辑器和文件列表里的报错仍是红色。
+Found a color that looks off? [Open an issue](https://github.com/hexhexin/pine-mist-theme/issues) with a screenshot.
+
+**说明**：Claude Code 面板里的报错文字也会是绿色，编辑器和文件列表里的报错仍是红色。预览图里的文件夹图标不包含在皮肤里。松雾是个人作品，与 Anthropic 无关。发现哪里颜色不对，欢迎[带截图反馈](https://github.com/hexhexin/pine-mist-theme/issues)。
 
 ## License
 
