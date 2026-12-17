@@ -1,9 +1,9 @@
 {
   "name": "pine-mist-theme",
-  "displayName": "松雾",
+  "displayName": "松雾 Pine Mist",
   "description": "A calm, low-contrast pine forest theme, light and dark. 松林色系，对比柔和，适合长时间看，含深浅两套",
   "version": "1.0.0",
-  "publisher": "hexhexin",
+  "publisher": "Hexhexin",
   "license": "MIT",
   "icon": "images/icon.png",
   "galleryBanner": {
