@@ -1,0 +1,81 @@
+{
+  "name": "muyun-dusk-cloud",
+  "displayName": "暮云 Dusk Cloud Theme",
+  "description": "A soft violet theme for people who write more than code: Markdown, docs and Claude Code chats. Light and dark, with matching folder icons. 暮云，给不只写代码的人用的紫色皮肤，含深浅两套和配套文件夹图标",
+  "version": "1.0.0",
+  "publisher": "Hexhexin",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1f1d24",
+    "theme": "dark"
+  },
+  "keywords": [
+    "theme",
+    "color-theme",
+    "purple",
+    "purple theme",
+    "violet",
+    "lavender",
+    "dusk",
+    "pastel",
+    "soft",
+    "light",
+    "dark",
+    "markdown",
+    "writing",
+    "writing theme",
+    "note-taking",
+    "claude",
+    "claude code",
+    "folder icons",
+    "紫色",
+    "紫色主题",
+    "紫色皮肤",
+    "主题",
+    "皮肤",
+    "浅色",
+    "深色",
+    "写作",
+    "笔记",
+    "护眼",
+    "文件夹图标"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hexhexin/vscode-themes.git",
+    "directory": "dusk-cloud"
+  },
+  "bugs": {
+    "url": "https://github.com/hexhexin/vscode-themes/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Dusk Cloud",
+        "label": "暮云 Dusk Cloud Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dusk-cloud.json"
+      },
+      {
+        "id": "Dusk Cloud Light",
+        "label": "暮云 Dusk Cloud Light",
+        "uiTheme": "vs",
+        "path": "./themes/dusk-cloud-light.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "dusk-cloud-icons",
+        "label": "暮云 Dusk Cloud Folders",
+        "path": "./icons/dusk-icons.json"
+      }
+    ]
+  }
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- The source moved to the hexhexin/vscode-themes repository. No color changes.
+- 源文件搬到 hexhexin/vscode-themes 仓库。颜色没有变化。
+
 ## 1.0.1
 
 - Easier to find in search. No color changes.

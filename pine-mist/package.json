@@ -2,7 +2,7 @@
   "name": "songwu-pine-mist",
   "displayName": "松雾 Pine Mist Theme",
   "description": "A calm green theme for people who write more than code: Markdown, docs and Claude Code chats. Light and dark. 松雾，给不只写代码的人用的皮肤，含深浅两套",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "Hexhexin",
   "license": "MIT",
   "icon": "images/icon.png",
@@ -40,7 +40,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/hexhexin/pine-mist-theme.git"
+    "url": "https://github.com/hexhexin/vscode-themes.git",
+    "directory": "pine-mist"
+  },
+  "bugs": {
+    "url": "https://github.com/hexhexin/vscode-themes/issues"
   },
   "engines": {
     "vscode": "^1.80.0"
